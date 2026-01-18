@@ -1,0 +1,7 @@
+{
+  "name": "Mawolela Security Services",
+  "description": "A premier security firm offering elite protection, 24/7 monitoring, and AI-driven risk assessments for residential and commercial clients.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
